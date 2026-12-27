@@ -9,6 +9,7 @@ spec:
     server: https://kubernetes.default.svc
   source:
     helm:
+      releaseName: argocd
       valueFiles:
         - values.yaml
     repoURL: "https://github.com/armosec/armo-platform-tools.git"
