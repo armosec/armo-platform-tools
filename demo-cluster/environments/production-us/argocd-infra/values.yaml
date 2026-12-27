@@ -1,5 +1,8 @@
 argocd:
   fullnameOverride: argocd
+  global:
+    image:
+      tag: v3.5.13
   server:
     service:
       type: LoadBalancer
